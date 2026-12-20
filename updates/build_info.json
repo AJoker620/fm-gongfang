@@ -1,0 +1,13 @@
+{
+  "version": "2.2.0",
+  "components": {
+    "app": {
+      "version": "2.2.0",
+      "size": 441668,
+      "sha256": "b3ad305d7d87a29de9e2d6142737ca29493d576cc433421501a2c12faf73c47d",
+      "url": "app-2.2.0.zip"
+    }
+  },
+  "latest": "D:\\DSH-D\\github_auto\\updates\\latest.json",
+  "signed": true
+}
