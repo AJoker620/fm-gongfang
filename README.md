@@ -12,3 +12,7 @@ https://raw.githubusercontent.com/AJoker620/fm-gongfang/main/updates/latest.json
 - 这是静态仓库更新源，不使用 GitHub Releases
 
 更新器只替换 `tool/app` 等程序组件，不覆盖 `tool/cache`、`tool/kits`、`tool/config.json`。
+
+## 升级补丁
+
+V2.1 用户：`patch/FM工坊_V2.2_升级补丁.exe`
