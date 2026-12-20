@@ -1,13 +1,14 @@
 {
-  "version": "2.2.0",
+  "version": "2.3.1",
   "components": {
     "app": {
-      "version": "2.2.0",
-      "size": 441668,
-      "sha256": "b3ad305d7d87a29de9e2d6142737ca29493d576cc433421501a2c12faf73c47d",
-      "url": "app-2.2.0.zip"
+      "version": "2.3.1",
+      "size": 564203,
+      "sha256": "2a856cc20a0fc39bf6d6b76b62b62a2c477fdfee91a8aa07ad1d6431c139191c",
+      "url": "app-2.3.1.zip"
     }
   },
-  "latest": "D:\\DSH-D\\github_auto\\updates\\latest.json",
+  "full": null,
+  "latest": "D:\\DSH-D\\rel2311\\latest.json",
   "signed": true
 }
