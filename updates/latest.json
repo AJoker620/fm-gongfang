@@ -1,19 +1,19 @@
 {
   "payload": {
     "schema": 1,
-    "version": "2.2.0",
+    "version": "2.3.0",
     "min_version": "2.0.0",
-    "published_at": "2026-12-20T23:32:39+0800",
-    "notes": "V2.2.0：内置更新系统、独立更新设置、启动自动检查、失败回滚",
+    "published_at": "2026-12-21T00:00:35+0800",
+    "notes": "V2.3.0：大版本全量自动更新框架 / 更新器 / 完整包分片",
     "components": {
       "app": {
-        "version": "2.2.0",
-        "url": "app-2.2.0.zip",
-        "sha256": "b3ad305d7d87a29de9e2d6142737ca29493d576cc433421501a2c12faf73c47d",
-        "size": 441668,
+        "version": "2.3.0",
+        "url": "app-2.3.0.zip",
+        "sha256": "8d37bfc4ae8546ade4da47dc2da8f0dc716d9fc9483486ce8c217dff871c61c0",
+        "size": 562157,
         "target": "tool/app"
       }
     }
   },
-  "signature": "KxrQ3gwo7V0xzdZ/BXLq8YVvm8oyyu37PXGZjEg1FU/H0vzH8eTnnaxjUJxT1wUyCCRaVjNwCkwre1hcZIh+Sj2R1v36N/uOaXVexfxtqoIWu6ssHqIaoBNbSuwnwsufeCHCD802dty5bhomR8YEDU0ZCi+D5QK7GyrAbxwn0ie5wSDBn3dlVTUx8uroirbIv0fab47HydEyZlFaauFHnDIjpd8IJwXCUK7ef06eMS4RwWLJNcMu9ruLLNqJEx3FHtNqQo4u/IkREK2EmRG3XHoGR0lHwwBtrVwnqCPFB+N4SWe5dGQakQ1Dr8uJupZ+HRj1xvjo47c/knNPxeAs1Q=="
+  "signature": "UHAEhGYFIagwkprmfIr7va2R4hEgDZ1oS5EeG5d1g2NL9siPrjRAVa3antYM/kcXwnUG0dornfDyZkgDl8HTdA2pQF8cUXaRBx5Fih8qaWk9uxyfX+MBujCzwkkLYhd7N1cJIoldJwPtMad9CAJCTb3XyRqj+KE0otuRfSNwTQQp4heiVSuU6l9UB/HlaON+0kdiSRAWVNpaHP4V6sEIpJInY58CEUzIij5JEqFi6GsCUPMPKQlfDwXLOpw3RmRhBeCjVtLt1ZiyvVwhf6f5Hvm174k0lU2SMISpkWMH2rOwVLfSy5EKu4lbZOhGkNEOUAIgKS6OVdBlGoXSujLHXA=="
 }
