@@ -1,0 +1,19 @@
+{
+  "payload": {
+    "schema": 1,
+    "version": "2.2.0",
+    "min_version": "2.0.0",
+    "published_at": "2026-12-20T23:32:39+0800",
+    "notes": "V2.2.0：内置更新系统、独立更新设置、启动自动检查、失败回滚",
+    "components": {
+      "app": {
+        "version": "2.2.0",
+        "url": "app-2.2.0.zip",
+        "sha256": "b3ad305d7d87a29de9e2d6142737ca29493d576cc433421501a2c12faf73c47d",
+        "size": 441668,
+        "target": "tool/app"
+      }
+    }
+  },
+  "signature": "KxrQ3gwo7V0xzdZ/BXLq8YVvm8oyyu37PXGZjEg1FU/H0vzH8eTnnaxjUJxT1wUyCCRaVjNwCkwre1hcZIh+Sj2R1v36N/uOaXVexfxtqoIWu6ssHqIaoBNbSuwnwsufeCHCD802dty5bhomR8YEDU0ZCi+D5QK7GyrAbxwn0ie5wSDBn3dlVTUx8uroirbIv0fab47HydEyZlFaauFHnDIjpd8IJwXCUK7ef06eMS4RwWLJNcMu9ruLLNqJEx3FHtNqQo4u/IkREK2EmRG3XHoGR0lHwwBtrVwnqCPFB+N4SWe5dGQakQ1Dr8uJupZ+HRj1xvjo47c/knNPxeAs1Q=="
+}
