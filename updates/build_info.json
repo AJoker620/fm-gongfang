@@ -1,14 +1,18 @@
 {
-  "version": "2.3.3",
+  "version": "2.3.4",
   "components": {
     "app": {
-      "version": "2.3.3",
+      "version": "2.3.4",
       "size": 610757,
-      "sha256": "84a3cba9e7b4652295377c7957587a7ff8f6c059ed9aba431c70b55b209fb88e",
-      "url": "app-2.3.3.zip"
+      "sha256": "e46fb3e812918b2faed7a6b1ab2efb77f84bd477b2a5b15d9eeaf2c1b1bd7469",
+      "url": "app-2.3.4.zip"
     }
   },
-  "full": null,
+  "full": {
+    "size": 611700,
+    "sha256": "511702b38c09e3a3a649652a3fff7640afa3682f0e6b53e8826d84f80e41d8d9",
+    "parts": 1
+  },
   "latest": "E:\\FM26\\资源\\FM工坊\\release\\updates\\latest.json",
   "signed": true
 }
