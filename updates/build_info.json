@@ -1,14 +1,14 @@
 {
-  "version": "2.3.2",
+  "version": "2.3.3",
   "components": {
     "app": {
-      "version": "2.3.2",
-      "size": 569491,
-      "sha256": "b7b17efb12d49a2807e65882e1b3593c14297a43ac1e5f7271f77fc160da98c3",
-      "url": "app-2.3.2.zip"
+      "version": "2.3.3",
+      "size": 610757,
+      "sha256": "84a3cba9e7b4652295377c7957587a7ff8f6c059ed9aba431c70b55b209fb88e",
+      "url": "app-2.3.3.zip"
     }
   },
   "full": null,
-  "latest": "D:\\DSH-D\\rel232\\latest.json",
+  "latest": "E:\\FM26\\资源\\FM工坊\\release\\updates\\latest.json",
   "signed": true
 }
