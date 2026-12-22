@@ -1,19 +1,31 @@
 {
   "payload": {
     "schema": 1,
-    "version": "2.3.3",
+    "version": "2.3.4",
     "min_version": "2.0.0",
-    "published_at": "2026-12-22T21:13:09+0800",
-    "notes": "V2.3.3 更新说明\n\n头像工坊\n1. 修复头像包目录正确但读取不到参考图的问题：头像根目录改为动态读取，读取存档前会刷新头像包与 config.xml 缓存。\n2. 支持普通头像包的 config.xml 映射（from→to person/uid/portrait），并支持 r-<uid>.png 随机人文件名。\n3. 手动选择单个头像包文件夹或头像包根目录时也能识别；旧配置指向不存在的目录会自动回退到自动探测。\n4. 头像包管理新增「选择头像包根目录…」和「恢复自动探测」；选择后立即重新匹配当前球员的参考图，无需重启。\n5. 包管理中的「选择目录…」改名为「选择输出目录…」，避免与参考图根目录混淆；窗口会提示环境变量覆盖情况。\n\n其他\n6. 2D 设计功能保持封档不变。\n",
+    "published_at": "2026-12-22T21:41:29+0800",
+    "notes": "V2.3.4 更新说明\n\n启动器修复\n1. 修复部分用户更新后双击 FM工坊.exe 报 \"Failed to load Python DLL ... python312.dll\" 的问题。\n2. 根目录 FM工坊.exe 改为原生小启动器：不再用 PyInstaller 把 Python 运行库解压到 %TEMP%，而是直接调用随包 pythonw.exe。\n3. 采用覆盖式完整更新：替换 FM工坊.exe 与 tool/app，不覆盖 ComfyUI、python、配置、缓存、头像包和用户数据。\n4. 如果当前 FM工坊.exe 已无法打开，请先运行安装目录里的 Start.cmd，再点「检查更新」。\n\n包含 2.3.3 的头像工坊修复\n5. 修复头像包目录正确但读取不到参考图的问题：头像根目录动态读取，读取存档前刷新头像包与 config.xml 缓存。\n6. 支持普通头像包 config.xml 映射、r-<uid>.png 随机人文件名，以及单个头像包文件夹作为根目录。\n7. 头像包管理新增「选择头像包根目录…」「恢复自动探测」，选择后立即重新匹配当前球员参考图。\n8. 「选择目录…」改名为「选择输出目录…」，避免与参考图根目录混淆。\n",
     "components": {
       "app": {
-        "version": "2.3.3",
-        "url": "app-2.3.3.zip",
-        "sha256": "84a3cba9e7b4652295377c7957587a7ff8f6c059ed9aba431c70b55b209fb88e",
+        "version": "2.3.4",
+        "url": "app-2.3.4.zip",
+        "sha256": "e46fb3e812918b2faed7a6b1ab2efb77f84bd477b2a5b15d9eeaf2c1b1bd7469",
         "size": 610757,
         "target": "tool/app"
       }
+    },
+    "full": {
+      "version": "2.3.4",
+      "size": 611700,
+      "sha256": "511702b38c09e3a3a649652a3fff7640afa3682f0e6b53e8826d84f80e41d8d9",
+      "parts": [
+        {
+          "url": "full-2.3.4-part-001.bin",
+          "sha256": "511702b38c09e3a3a649652a3fff7640afa3682f0e6b53e8826d84f80e41d8d9",
+          "size": 611700
+        }
+      ]
     }
   },
-  "signature": "AxM7CtcAq+DSkIRGG3cOKBy2Nzmx3cNcnouzv5KMFbSYddqctyde4jiCzvDFxKWmQQVYUoxv+RbLmWVbH+nl5TTIxIjKkDze9TU2SPQMWR8Qn6bT3T1RptldiZK28AY397Sgg+sYuoI+eqw6S6aHQTIBwsmvLMS7Ji5AO7X6t5jPeSd1F6b1tOQGLe15ThuMEF77DFqoUiGyZeFZrxcb7jz3tv42hvQg5f980a8rVc2Q+29k26RPAtcIkoGlbYLlgy+FmKA7nH/eeBmZ4G4FJM41/QMmHXMVlov99NJxp0dh+5V385xukf6HL6y3Fr2Z8OZmJ7YJwWb+NevsYxwreA=="
+  "signature": "nwjJfEnqYcRIGIRM/3GsO/sG/baqau3pUq7Nc0vfhfEkLw/qUNGwqqE2QX1kT38O9HBlyWGe1i0QIxaLZFcmMsTqMMwsLYKs4RfO054DTU5ZQnVJgGqmGL4iW6bGfmOM+VQMkef6LBKcK4KJ5T+NrvxD2Ic6ubJLerefxxvx+o/781D4obuREYpvld3WNO2AQZgYO4Fx7VPywAzq7BE3JduS1HBO4PTiPTM7rpdYsYW4FLm+YQ5ivdDDZPc/deSPfDXYfDBMehjpul9JDR4s3RPHzQb9DwQnhDdAXkfelTCl44Pi1S1qSnj+n3O9xh+ytd745uOU4D67CvJ3Yw+wZQ=="
 }
