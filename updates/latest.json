@@ -1,31 +1,31 @@
 {
   "payload": {
     "schema": 1,
-    "version": "2.4.1",
+    "version": "2.4.2",
     "min_version": "2.0.0",
-    "published_at": "2026-12-24T02:33:32+0800",
-    "notes": "# FM工坊 V2.4.1 更新说明\n\n本次更新重点是：2D 设计链路独立完善、2D/3D 赛季包拆分、球衣总览改为已打包赛季包、动作库扩充、调色盘记忆。3D 设计核心不改。\n\n## 头像工坊\n\n1. 动作库扩充到 **122 条**：外场 86 条、门将 36 条。\n2. 本次新增 **60 条**动作：57 条去重并入动作 + 3 条明星招牌独立变体。\n3. 明星招牌款 49~73 共 25 个全部独立加入：dab、无形长弓、摇篮、面罩、mic drop、拳击敲铃、思考者、打电话、划船、武术抱拳、狼嚎、指队友、戳太阳穴、下压冷静、扯领口、单臂握拳、睡觉、相机框、卷筒望远镜、拉眼睑、耳侧喇叭、小茶杯、摩托车油门、比心碎心、推眼镜。\n4. 新动作全部按硬约束改写：上半身构图、双手不高于头部、双眼睁开、不背对镜头。\n5. 动作分配继续按 uid 固定；同一 variant 稳定，variant+1 换动作；新动作池会重新散列。\n\n## 2D 球衣\n\n6. 2D 新增 17 个花纹，下拉列表共 **28 个**；3D 花纹列表保持 11 个不变。\n   - 新增：单条竖带、胸带、半半、四格、棋盘格、渐变、视觉渐变条、斜切色块、十字、蛇纹、大理石、迷彩、佩斯利、波点、动物纹、像素、羽毛人字。\n   - 现有竖条/横条/细竖条/斜带/人字/几何碎片不重复加入。\n7. 2D 品牌库接入 20 个著名品牌的高清矢量 PNG（长边 4096）：Adidas、Nike、Puma、Umbro、Kappa、New Balance、Under Armour、Reebok、Mizuno、Hummel、Emirates、Etihad Airways、Qatar Airways、Standard Chartered、Spotify、Samsung、Red Bull、Visa、AutoGlass、FedEx。\n8. 这些 2D 高清品牌支持 **原色 / 球队 / 白色** 三种上色：\n   - 原色：保留品牌原色\n   - 球队：使用球衣辅色/字色\n   - 白色：纯白\n   - 3D 仍使用原来的 1024 图，不受影响。\n9. 2D 赞助商/袖标完整 Logo 渲染：取消左裁切，保留完整标志。\n10. 修复 2D AI 最终版串款问题：修改/生成一个款式不再清空其它款式的 AI 最终版；此前丢失的主场/客场最终版已恢复。\n11. 修复 Windows 原生调色盘点不开的问题；底部 16 格自定义色改由 `config.json` 持久保存，重启后仍保留。该项对 2D、3D 球衣及图层颜色都生效。\n12. 2D 花纹使用独立注册表和 2D 模板副本，不污染 3D 花纹与 3D 渲染。\n\n## 赛季包与球衣总览\n\n13. 2D 赛季包与 3D 原设计正式分开：\n    - 2D 赛季包只要求 2D 的 6 款 AI 最终版\n    - 不再要求 3D 原设计，也不再要求 3D AI 最终版\n    - 2D 赛季包仍会正常生成 6 款 3D 球衣：用 2D AI 最终版作为源图自动重建 2D/3D 球衣和两份 config.xml\n    - 3D 页面单独发起赛季包时仍按 3D 原设计规则检查\n14. 球衣总览改为读取**已打包赛季包**：\n    - 只显示赛季包 `2D球衣` 文件夹里的 6 张球衣，不再显示本地模板预览\n    - 顶部新增「已打包赛季包」切换栏，可切换不同赛季包\n    - 显示启用/停用状态；默认选中当前启用赛季包\n    - 新包生成、启用状态变更后自动刷新列表\n15. 修复球衣总览中门将 ID 被误识别为球队 ID 的问题，确保 6 款球衣都能显示。\n\n## 更新方式与注意\n\n16. 本次为完整更新：安装包会替换/补入 `FM工坊.exe`、`tool/app`、`tool/brandlib/logos_2d`、`tool/templates/clean_destriped.png`，并保留 `tool/launcher.py`、`Start.cmd` 的更新。\n17. 不会覆盖 `ComfyUI`、`python`、`tool/config.json`、`tool/cache`、头像包和用户数据。\n18. 版本号：V2.4.1；完整更新覆盖范围比 2.4.0 增加了 2D 高清品牌资产目录与去条纹模板。\n19. 3D 设计主流程未改动；旧 3D AI 候选和最终版继续可用。\n",
+    "published_at": "2026-12-24T23:07:27+0800",
+    "notes": "# FM工坊 V2.4.2 稳定性更新说明\n\n## 头像工坊\n\n- 撤销前检查整批原图和配置备份。备份缺失或损坏时停止撤销，并提示原因。\n- 图片已经生成但写入映射失败时，可在任务中心重试。工坊会先核对已有图片，再补写映射，无需重新生图。\n- 保存头像时先校验临时文件。候选头像入库失败时，自动尝试恢复原图及配置。\n- 优化大量头像的 config.xml 重建速度，减少批量任务中重复扫描目录和复制数据的开销。\n\n## 球衣工坊\n\n- 打开打包窗口时保留已有目录名称。切换赛季支持包含空格的目录名，遇到配置或图片缺失时停止切换。\n- 先在临时目录生成并校验整套球衣，成功后再替换原包。重做已停用的赛季时保留停用状态。\n- 保留现有 2D 和 3D 最终版规则，3D 核心渲染逻辑不变。\n\n## 设置与更新\n\n- 导入设置包时保留本机服务商、地址、模型和密钥。需要切换服务时，请在引擎设置中手动调整。保存失败会提示并停止后续导入。\n- 修复工作区切换后的按钮高亮。两种启动方式使用相同的更新检查入口。\n- 过滤过旧的更新包，检查最低版本要求。全量包下载支持备用线路，安装前再次核对版本与文件完整性。\n",
     "components": {
       "app": {
-        "version": "2.4.1",
-        "url": "app-2.4.1.zip",
-        "sha256": "1c070ffec891b0f96e61bdb729e64d38e813ceda7b386bcf2d7943bb6b38ec41",
-        "size": 650350,
+        "version": "2.4.2",
+        "url": "app-2.4.2.zip",
+        "sha256": "c803e5a8a10b07433b670f12b6051685b691213da1f00351b365635a907b1286",
+        "size": 654149,
         "target": "tool/app"
       }
     },
     "full": {
-      "version": "2.4.1",
-      "size": 7271534,
-      "sha256": "cc66fddfd92675093b939f0064545edb45c413eda48dc138c98135335943f2b6",
+      "version": "2.4.2",
+      "size": 7170262,
+      "sha256": "ab4e70c68947e36fc25830145ee7fa27262eee0905c3e1e951de71a06fe53feb",
       "parts": [
         {
-          "url": "full-2.4.1-part-001.bin",
-          "sha256": "cc66fddfd92675093b939f0064545edb45c413eda48dc138c98135335943f2b6",
-          "size": 7271534
+          "url": "full-2.4.2-part-001.bin",
+          "sha256": "ab4e70c68947e36fc25830145ee7fa27262eee0905c3e1e951de71a06fe53feb",
+          "size": 7170262
         }
       ]
     }
   },
-  "signature": "N+usinovdMBRAhJd2fSy/GfG/dRTohb+OneT3CzOC/IvqTsmh3Xk3J0cn1LFBdf355Af+3/19toBZt7qhw/xx0w4JXwOLDWe31we2ZIHTZ+7Xvwes374p/X0oZ6m4kjfMO6SC4I7LRDeT5O4vmP7CZAQeMXMPpMcyGGr+9hVi4A2KxCIxkYxv+/n03Pln9+BdrdleQB8mEJRHTFr+PP+ItgZlapIrlV8+VxBJNfubK6r0PGjNQfqzUh/hLpd363qnSlqs9zV9indxgAdg+ntd9JZd+8h4gjo6po3va1CiuS6W0UrISQVPtrTXwC8KsSkf/MJh9MKE9ELSn6Y8JASYQ=="
+  "signature": "gENHdzHxQR3kBnVz0Jp/HOIdT+hYaDA4poQADtzeJyDziA5pnJacqCm9u1FGOk/Kflq7NnjgwU/mg3MhKsBdqGlC6BUR7fsepNFl3aaYN1PVGa6q66VMv9DcJuwPdFv5riJm0SyihKX9+rCcHYNRNXzAJ9YNqf3OfMK+9PxSk+PaVgUwlPThNRUHPceEncYB8ziTv4HY2lcyh4hRoQAfKPRgqtizX971eyNdvjZLEiMpoFGB/cRT0fGCqdAb9sKCL8hrKrq/kd+yO/PGwGWICKW7+b/sV947VoWLDAWpdZ61sjmdO1feWJp0eo5LrcuUyKYkhfbYUQwhGBsEayg6Zw=="
 }
