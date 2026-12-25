@@ -1,31 +1,31 @@
 {
   "payload": {
     "schema": 1,
-    "version": "2.4.4",
+    "version": "2.5.0",
     "min_version": "2.0.0",
-    "published_at": "2026-12-25T21:28:34+0800",
-    "notes": "# FM工坊 V2.4.4 更新说明\n\n- 头像单人出图新增直接生成及 2、3、4 张候选档位。每批从外场或门将动作库随机抽取，批内不重复。进度与候选逐张显示。\n- 单人出图和全部候选沿用开始时的主滤镜。补图沿用原批次动作和滤镜。批量与导出继续使用独立滤镜。\n- 修复部分 Windows 环境下 Start.cmd 无法启动的问题。启动脚本统一使用 ASCII 和 CRLF，启动后不再保留终端窗口。\n- 启动时直接打开工坊，待安装更新可在界面手动执行。启动与应用报错写入安装目录的 FM工坊日志.txt。脚本在 Python 启动前遇到错误时写入 FM-startup.log。\n",
+    "published_at": "2026-12-26T02:26:59+0800",
+    "notes": "# FM工坊 V2.5.0 更新说明\n\n## 新增球场工坊\n\n- 按球队 ID 查找现有球场图。左侧查看游戏球场图，右侧预览 Front Office 结构参考图，也可以手动导入参考图。\n- 优先读取当前存档已关联的 Front Office 资料，缺少关联时尝试从原版存档读取。未读到的字段可以手动填写。\n- 提示词结合看台方位、容量、顶棚、年龄与状况。逐个看台可指定把球队主色用在顶棚、座椅或两者。球队队徽可作为参考，周围景观随城市变化。\n- 支持俯瞰、看台内景等镜头和白天、夜景。夜景按球场规模调整灯光。生成成功后可安装到工坊自己的球场图包，覆盖时备份旧图。\n\n## 头像工坊\n\n- 「生成头像」也从动作池随机选取动作，外场球员和门将使用各自的动作池。同批候选动作不重复。\n- 保脸重绘和候选生成加强了胡须约束。参考图无须时要求保持干净剃净，参考图有须时要求保留形状和浓密度。\n\n## 窗口适配与稳定性\n\n- 优化头像工坊、球衣工坊、球衣总览与球场工坊的窗口适配。窄窗口下关键操作保持可达，球场双预览按空间并排或上下排列。\n- 球场目录自动识别。安装前校验球队 ID，覆盖前备份，映射写入失败时恢复旧图。\n\n## 当前版本说明\n\n- Front Office 自动资料读取依赖当前存档已有的本地关联。原版自动读取取决于存档格式支持，玩家可手动补填和导入参考图。\n- 球场图在游戏内的显示取决于皮肤的资源映射。皮肤一键切换预设暂未随本版发布。\n",
     "components": {
       "app": {
-        "version": "2.4.4",
-        "url": "app-2.4.4.zip",
-        "sha256": "01608a756d395447607a5d65c0e923457cb112df20d842fce03fb974b1dfbf8c",
-        "size": 663953,
+        "version": "2.5.0",
+        "url": "app-2.5.0.zip",
+        "sha256": "6fa1fc615df17455dfc95c83505cee124855e3d516a8f9f26fff82d978164541",
+        "size": 686491,
         "target": "tool/app"
       }
     },
     "full": {
-      "version": "2.4.4",
-      "size": 7180385,
-      "sha256": "cd3034e1a2671e08ba7b2e78886880969affe2652b698fa616bac4ad0f183b9f",
+      "version": "2.5.0",
+      "size": 7202996,
+      "sha256": "406f748e63572d809a378da59727689ff8e1371dba4a9a5c429221bd20eea0a9",
       "parts": [
         {
-          "url": "full-2.4.4-part-001.bin",
-          "sha256": "cd3034e1a2671e08ba7b2e78886880969affe2652b698fa616bac4ad0f183b9f",
-          "size": 7180385
+          "url": "full-2.5.0-part-001.bin",
+          "sha256": "406f748e63572d809a378da59727689ff8e1371dba4a9a5c429221bd20eea0a9",
+          "size": 7202996
         }
       ]
     }
   },
-  "signature": "O3jZaf0iYbd06h3NmBZoSYkfgZkq3wK2AL0T6HlYvUyheeg3ZY/61tjsxH5KfzXffO4i5IZwo1TiMHSoEJSi5ce3yhZCQPLe0KE20Ngtla1YVLyv91PUUGVy9hkhHzBKfMQxetxo0LxEst9eeevKTkkJlKmEnCgO5ncKjupSpOeEZn95RPPKgXNqxfkhxF5L9/1ojfVVdGP4gOQtiLk8eEElZ9/NNGmvwK8KGTrxRzbC/9ZS6Z0pk3RZB23xH5pbxOqRaqVu2hK5szmgqPzYrjjo6chJf4FEETPIveQCcoHjVXtO52RqevzJErB2sstP6lowZHyQXBkQbQpcZw/XZQ=="
+  "signature": "S+Zb3VHjbpajl6P9exnZ0ETXtuGFy1SnVcKEOYXLcD4lPWYaC8zJjtx27j67SfTIfsMFuRQGUw46gJPFwTzkeZ44ygo6HWdAF+WkKRSH5JaxQgu/9VzNtXgM3MYx2tteGnD6MgoFVAC4z9sxdE8/D2jLdDmnRilMLTx1UMFBWIm3n3M7mS1N0eRmd1HbYCt9eTXh/khCq9XfGbZS+hnw+9IOYACIr0yV7LMHBQidEICIjJZ2VjeDi2r53lTDrjuTlrUTpJ4bNhAu0JrVJBRFfsItE7DR+ofXiQJ94zTXd1Pqr7JBCdrwltc3dxnANxyRPMeMS1c64nIJ3EhxgoOiPw=="
 }
