@@ -1,31 +1,31 @@
 {
   "payload": {
     "schema": 1,
-    "version": "2.4.3",
+    "version": "2.4.4",
     "min_version": "2.0.0",
-    "published_at": "2026-12-25T00:52:26+0800",
-    "notes": "# FM工坊 V2.4.3 更新说明\n\n## 新增两种生图方式\n\n- 在「引擎设置」选择「ChatGPT 登录生图」，可复用本机 Codex 的 ChatGPT 登录。首次使用需安装支持生图的 Codex 桌面版或 CLI，并在浏览器完成授权。生图使用当前账号额度，无需填写 API Key。\n- 新增「OpenAI 官方生图」，自动设置官方地址和图像模型。密钥独立加密保存，也可使用 OPENAI_API_KEY。API 单独计费，原有兼容接口继续保留。\n- 使用在线引擎时，提示词和参考图会发送至相应服务。球衣工坊需选择使用外部引擎的模式。\n\n## ChatGPT 头像候选\n\n- 四张候选最多同时生成两张，按引擎并发设置执行。同批次复用连接，每张图片使用独立会话。\n- 候选窗口逐张展示图片，并显示连接、等待、生成状态和耗时。看到满意的图片即可选用，也可以停止剩余任务。已提交的请求仍可能消耗额度。\n- 超时或中断后保留已完成的候选。再次点击「出候选挑一张」，可查看已有图片，或按当前设置只补缺少的图片。\n- 区分连接中断和生图超时。服务确认开始生成时，适当延长等待时间。\n\n## 动作调整\n\n双手比心时，要求人物居中，心形位于领口下方的胸口正中，避开底部姓名条。帽子戏法继续使用三指手势。调整对新生成的图片生效，已有头像保持不变。\n",
+    "published_at": "2026-12-25T21:28:34+0800",
+    "notes": "# FM工坊 V2.4.4 更新说明\n\n- 头像单人出图新增直接生成及 2、3、4 张候选档位。每批从外场或门将动作库随机抽取，批内不重复。进度与候选逐张显示。\n- 单人出图和全部候选沿用开始时的主滤镜。补图沿用原批次动作和滤镜。批量与导出继续使用独立滤镜。\n- 修复部分 Windows 环境下 Start.cmd 无法启动的问题。启动脚本统一使用 ASCII 和 CRLF，启动后不再保留终端窗口。\n- 启动时直接打开工坊，待安装更新可在界面手动执行。启动与应用报错写入安装目录的 FM工坊日志.txt。脚本在 Python 启动前遇到错误时写入 FM-startup.log。\n",
     "components": {
       "app": {
-        "version": "2.4.3",
-        "url": "app-2.4.3.zip",
-        "sha256": "df3ff07b02f194bbfd9185fac5eea31f0b2f5d2a92b8a8099a1d04d3e5afb00c",
-        "size": 663204,
+        "version": "2.4.4",
+        "url": "app-2.4.4.zip",
+        "sha256": "01608a756d395447607a5d65c0e923457cb112df20d842fce03fb974b1dfbf8c",
+        "size": 663953,
         "target": "tool/app"
       }
     },
     "full": {
-      "version": "2.4.3",
-      "size": 7179358,
-      "sha256": "75db9c0011678ec7bda9f98bb5d4ff679d03ec15846e90fe8b76a5993236a5c2",
+      "version": "2.4.4",
+      "size": 7180385,
+      "sha256": "cd3034e1a2671e08ba7b2e78886880969affe2652b698fa616bac4ad0f183b9f",
       "parts": [
         {
-          "url": "full-2.4.3-part-001.bin",
-          "sha256": "75db9c0011678ec7bda9f98bb5d4ff679d03ec15846e90fe8b76a5993236a5c2",
-          "size": 7179358
+          "url": "full-2.4.4-part-001.bin",
+          "sha256": "cd3034e1a2671e08ba7b2e78886880969affe2652b698fa616bac4ad0f183b9f",
+          "size": 7180385
         }
       ]
     }
   },
-  "signature": "JEjncn5Xj5TjZ4CK7Gb0M0sBo3hYesa+vqrmJLppuNYjdtqdVKrs/hent7iQsBTTbyjDLxQbuSjoIM/ayFA1y9Uw/IMSDF6akVw2tLKuK5gBg4zvyXJrcr4ryDJcl8PmgNJkJlj0MxwMTH4n6QKEkO/IMD/CL9ulwPC0/n0aVuPwa/z8gPE7RD9KKffV7tjMbA0TleJ+S31PFEsdFrVZWlePQiV7Gp+vbTSPhyi6axe6L5Kj3yuQ1wU/0wMer8+QCAji05dhGllmhp8e/CjBNq84Ipb/E5Ve/ljWcNQBcB3hZhf/SCTbDj7r8mDvQJ/7tzbz2FhvE36E/3fCTxD0jQ=="
+  "signature": "O3jZaf0iYbd06h3NmBZoSYkfgZkq3wK2AL0T6HlYvUyheeg3ZY/61tjsxH5KfzXffO4i5IZwo1TiMHSoEJSi5ce3yhZCQPLe0KE20Ngtla1YVLyv91PUUGVy9hkhHzBKfMQxetxo0LxEst9eeevKTkkJlKmEnCgO5ncKjupSpOeEZn95RPPKgXNqxfkhxF5L9/1ojfVVdGP4gOQtiLk8eEElZ9/NNGmvwK8KGTrxRzbC/9ZS6Z0pk3RZB23xH5pbxOqRaqVu2hK5szmgqPzYrjjo6chJf4FEETPIveQCcoHjVXtO52RqevzJErB2sstP6lowZHyQXBkQbQpcZw/XZQ=="
 }
